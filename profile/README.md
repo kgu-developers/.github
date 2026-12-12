@@ -11,6 +11,12 @@
 
 &nbsp;
 
+## ✍️Blog
+
+https://land.kgudevelopers.monster/blog
+
+&nbsp;
+
 ## 👨🏻‍💻 Members
 
 <!-- MEMBERS:START -->
